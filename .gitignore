@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.DS_Store
+
+# Rebuildable artifacts
+data/warehouse/*.duckdb
+models/*.joblib
+reports/*.csv
+reports/*.json
+reports/figures/*.png
+powerbi/exports/*.csv
+
+# Keep directory placeholders
+!models/.gitkeep
+!reports/.gitkeep
+!reports/figures/.gitkeep
+!powerbi/exports/.gitkeep

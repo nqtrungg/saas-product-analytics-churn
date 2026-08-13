@@ -1,0 +1,10 @@
+CREATE SCHEMA IF NOT EXISTS raw;
+CREATE OR REPLACE VIEW raw.accounts AS SELECT * FROM read_parquet('{raw}/accounts.parquet');
+CREATE OR REPLACE VIEW raw.users AS SELECT * FROM read_parquet('{raw}/users.parquet');
+CREATE OR REPLACE VIEW raw.plans AS SELECT * FROM read_parquet('{raw}/plans.parquet');
+CREATE OR REPLACE VIEW raw.subscriptions AS SELECT * FROM read_parquet('{raw}/subscriptions.parquet');
+CREATE OR REPLACE VIEW raw.invoices AS SELECT * FROM read_parquet('{raw}/invoices.parquet');
+CREATE OR REPLACE VIEW raw.payment_attempts AS SELECT * FROM read_parquet('{raw}/payment_attempts.parquet');
+CREATE OR REPLACE VIEW raw.product_events AS SELECT * FROM read_parquet('{raw}/product_events.parquet');
+CREATE OR REPLACE VIEW raw.support_tickets AS SELECT * FROM read_parquet('{raw}/support_tickets.parquet');
+CREATE OR REPLACE VIEW raw.churn_events AS SELECT * FROM read_parquet('{raw}/churn_events.parquet');

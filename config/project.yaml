@@ -1,0 +1,21 @@
+project:
+  name: saas-product-analytics-churn
+  random_seed: 42
+  database_path: data/warehouse/saas_analytics.duckdb
+  raw_data_path: data/raw
+
+features:
+  first_snapshot: "2024-01-31"
+  last_snapshot: "2025-09-30"
+  snapshot_interval: month
+  observation_days: 30
+  long_observation_days: 90
+  label_horizon_days: 30
+  target_column: churn_30d
+
+model:
+  validation_start: "2025-04-01"
+  test_start: "2025-07-01"
+  primary_metric: average_precision
+  threshold_objective: f1
+  shap_sample_size: 1000
